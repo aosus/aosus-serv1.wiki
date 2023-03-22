@@ -53,7 +53,7 @@ then follow this guide:
 
 <https://linuxiac.com/how-to-set-up-automatic-updates-on-debian/>
 
-**add `"Docker ${distro_codename}"` and `"Tailscale ${distro_codename}"` to allowed origins to update docker and Tailscale**
+**add `"Docker:${distro_codename}"` and `"Tailscale:${distro_codename}"` to allowed origins to update docker and Tailscale**
 
 ## Enable IPv6
 
